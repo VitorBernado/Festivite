@@ -1,0 +1,38 @@
+:root {
+  /* fonts */
+
+  --logo: 400 2.5rem "Leckerli One", cursive;
+  --heading-md: 600 1.75rem "Baloo 2", sans-serif;
+  --heading-sm: 600 1.125rem "Baloo 2", sans-serif;
+  --text-md: 400 1rem "Open Sans", sans-serif;
+  --text-sm: 400 0.875rem "Open Sans", sans-serif;
+  --text-xs: 400 0.75rem, "Open Sans", sans-serif;
+
+  /* Brand-colores */
+
+  --brand-light: #59b2ff;
+  --brand-mid: #3487cf;
+  --brand-dark: #1d6fb6;
+
+  /* Feedback-colors */
+
+  --danger: #ff5959;
+
+  /* Input-colors */
+
+  --input-base: #1c1f21;
+  --input-stroke: #363b40;
+  --input-placeholder: #869198;
+
+  /* Shape-colors */
+
+  --shape-background: #131516;
+  --shape-body: #212427;
+  --shape-button: #2d3136;
+  --shape-hover: #383d42;
+
+  /* Text-colors */
+
+  --text: #c8cdd0;
+  --text-heading: #f9f9f9;
+}
