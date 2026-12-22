@@ -1,10 +1,15 @@
-:root {
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
 body {
+  background-color: var(--shape-background);
   color: var(--text);
   font: var(--text-sm);
+}
+
+main {
+  overflow: auto;
 }

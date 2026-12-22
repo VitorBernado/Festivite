@@ -1,0 +1,25 @@
+.aside-container {
+  background: url(../assets/post.svg) no-repeat center/cover;
+  height: calc(100vh - 2.5rem);
+
+  border-radius: 1.25rem;
+
+  & header {
+    padding: 2rem;
+
+    & img {
+      width: 3rem;
+    }
+
+    & h1 {
+      font: var(--logo);
+      color: #ff598b;
+      margin-block: 1rem 0.25rem;
+    }
+
+    & p {
+      font: var(--text);
+      color: var(--text-heading);
+    }
+  }
+}
