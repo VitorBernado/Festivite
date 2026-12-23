@@ -2,8 +2,17 @@
   display: grid;
   grid-template-columns: 31.25% 1fr;
   padding: 1.25rem;
-  gap: 1, 25;
+  gap: 1.25rem;
 
   overflow: hidden;
   height: 100vh;
+}
+
+main {
+  overflow: auto;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
 }

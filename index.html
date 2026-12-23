@@ -14,6 +14,8 @@
   </head>
   <body>
     <div id="app">
+      <!-- aside -->
+
       <aside>
         <div class="aside-container">
           <header>
@@ -26,7 +28,107 @@
           </header>
         </div>
       </aside>
-      <main><div class="main-container"></div></main>
+
+      <!-- main  -->
+
+      <main>
+        <div class="main-container">
+          <h2>Crie seu convite</h2>
+
+          <!-- forms -->
+
+          <form method="post" enctype="multipart/form-data">
+            <fieldset>
+              <legend>
+                <img
+                  src="assets/icons/calender-icon.svg"
+                  alt="icone de calendario"
+                />
+                <h3>Sobre o evento</h3>
+              </legend>
+
+              <!-- input -->
+
+              <div class="input-wrapper">
+                <label for="title">Título</label>
+                <input
+                  type="text"
+                  name="title"
+                  id="title"
+                  placeholder="Nome do evento"
+                />
+              </div>
+
+              <div class="input-container">
+                <div class="input-wrapper">
+                  <label for="start-event">Início</label>
+                  <input
+                    type="datetime-local"
+                    name="start-event"
+                    id="start-event"
+                    lang="pt-br"
+                  />
+                </div>
+
+                <div class="input-wrapper">
+                  <label for="final-event">Fim</label>
+                  <input
+                    type="datetime-local"
+                    name="final-event"
+                    id="final-event"
+                  />
+                </div>
+              </div>
+
+              <div class="input-container">
+                <div class="input-wrapper">
+                  <!-- toggle -->
+                  <label for="type-event">Tipo</label>
+                  <div class="toggle-container">
+                    <label for="type-in-person">
+                      <input
+                        type="radio"
+                        name="type-event"
+                        id="type-in-person"
+                        checked
+                      />
+                      <span class="in-person"></span>
+                      <span>Presencial</span>
+                    </label>
+
+                    <label for="type-online">
+                      <input type="radio" name="type-event" id="type-online" />
+                      <span class="online"></span>
+                      <span>Online</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="input-wrapper">
+                  <label for="location">Local</label>
+                  <input
+                    type="text"
+                    name="location"
+                    id="location"
+                    placeholder="Link ou endereço"
+                  />
+                </div>
+              </div>
+
+              <div class="textarea-wrapper">
+                <label for="description">Descrição</label>
+                <textarea
+                  name="description"
+                  id="description"
+                  placeholder="Escreva sobre os detalhes do evento"
+                  rows="5"
+                  cols="30"
+                ></textarea>
+              </div>
+            </fieldset>
+          </form>
+        </div>
+      </main>
     </div>
   </body>
 </html>
